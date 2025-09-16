@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Raxmetov Murodbek 👨‍💻
+### I'm a passionate Developer focused on creating efficient solutions 💻🚀
 
-<!--
-**Murodbek77/Murodbek77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 Education
+**Currently Studying**  
+Bachelor's in Computer Science (Ongoing)
 
-Here are some ideas to get you started:
+## 🛠️ Skills & Technologies
+- **Languages**: HTML, CSS, Python
+- **Web Development**: HTML, CSS
+- **Backend Development**: Python (Flask, Django - if applicable)
+- **Tools**: Git, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Experience
+**Intern/Junior Developer (or your role)**  
+*Currently starting out*  
+- Gaining experience through projects and learning.
+  
+## 🚀 Projects
+- **[Project Name 1]**: Description of your project here. Technologies used: HTML, CSS, Python.  
+  GitHub: [GitHub Link]
+- **[Project Name 2]**: Description of your project here. Technologies used: HTML, CSS, Python.  
+  GitHub: [GitHub Link]
+
+## 🏆 Certifications
+- None (yet)
+
+## 🌍 Let's Connect!
+- **Telegram**: [@Rakhmetof](https://t.me/Rakhmetof)
+- **Instagram**: [@_rakhmetoff](https://www.instagram.com/_rakhmetoff)
+- **GitHub**: [Your GitHub Profile](https://github.com/yourusername)
